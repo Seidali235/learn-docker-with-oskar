@@ -1,10 +1,15 @@
 services:
   # nginx: visar webbsidan och ska skicka /api/ vidare till tjänsten api
   web:
+  api:
+image: traefik/whoami 
+
+  
     image: nginx:alpine
     ports:
-      - "8080:80"      # Uppgift 2: ändra till port 9000 på datorn
+      - "9000:80"      # Uppgift 2: ändra till port 9000 på datorn
     volumes:
+    denpends-on 
       - ./html:/usr/share/nginx/html:ro
       - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
     # Uppgift 3: web ska starta efter api (depends_on)
