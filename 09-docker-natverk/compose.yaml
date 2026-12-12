@@ -10,9 +10,9 @@ networks:
 framsida:
 ipv4_address: 10.10.1.10 
   api:
-     networks: 
-baksida:
-ipv4_address: 10.10.2.20 
+     networks:
+     baksida:
+     ipv4_address: 10.10.2.20 
     image: traefik/whoami
     # Uppgift 4: api ska bara ligga i baksida, med adressen 10.10.2.20
 
