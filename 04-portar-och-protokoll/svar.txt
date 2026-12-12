@@ -13,5 +13,5 @@ Fråga 8: TCP
 Fråga 9: 404
 Fråga 10:  nginx/ 
 Fråga 11: HTTP /1.1 200 OK 
-Fråga 12:
-Fråga 13:
+Fråga 12:  Listen 
+Fråga 13: 101 
