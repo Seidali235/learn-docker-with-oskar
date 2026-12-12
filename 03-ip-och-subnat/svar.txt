@@ -17,5 +17,5 @@ Fråga 12: 192.168.10.126
 Fråga 13: Yes 
 Fråga 14: /26 
 Fråga 15: 10.20.0.128 
-Fråga 16: (your local IP address with prefix /24) 
+Fråga 16: 192.168.0.40 
 Fråga 17: Subnet 
