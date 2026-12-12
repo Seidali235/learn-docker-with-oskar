@@ -10,7 +10,7 @@ Fråga 5: TCP
 Fråga 6: 65535
 Fråga 7: 22
 Fråga 8: TCP
-Fråga 9:
+Fråga 9: 404
 Fråga 10:
 Fråga 11:
 Fråga 12:
