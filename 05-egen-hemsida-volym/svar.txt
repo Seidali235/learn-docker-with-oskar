@@ -3,4 +3,4 @@ Svar på frågorna i övning 05 (se README.md i den här mappen).
 Skriv ditt svar efter kolonet, på samma rad. Kommandon skrivs på EN rad.
 
 Fråga 1: docker run -d --name minsida -p 8080:80 -v "${PWD}/html:/usr/share/nginx/html:ro" nginx:alpine
-Fråga 2:
+Fråga 2: the changes update directly in the browser when you save the file. 
