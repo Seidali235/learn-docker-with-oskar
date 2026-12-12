@@ -15,7 +15,6 @@ image: traefik/whoami
     _api 
       - ./html:/usr/share/nginx/html:ro
       - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
-    # Uppgift 3: web ska starta efter api (depends_on)
     # Uppgift 5: healthcheck
 
   # Uppgift 1: lägg till tjänsten api här (image: traefik/whoami)
