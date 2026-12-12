@@ -16,3 +16,13 @@ services:
     # Uppgift 5: klient ska bara ligga i framsida
 
 # Uppgift 1 och 2: nätverken framsida (10.10.1.0/24) och baksida (10.10.2.0/24)
+
+networks:
+  framsida:
+    ipam:
+      config:
+        - subnet: 10.10.1.0/24
+  baksida:
+    ipam:
+      config:
+        - subnet: 10.10.2.0/24
