@@ -10,7 +10,7 @@ networks:
 framsida:
 ipv4_address: 10.10.1.10 
   api:
-networks:        
+     networks: 
 baksida:
 ipv4_address: 10.10.2.20 
     image: traefik/whoami
