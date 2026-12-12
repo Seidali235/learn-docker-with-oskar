@@ -1,1 +1,2 @@
  The period denotes the current directory and defines the build context for Docker. 
+  The changes are not reflected because the HTML file was copied into the image during the build. 
