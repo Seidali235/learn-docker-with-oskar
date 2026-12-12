@@ -6,6 +6,9 @@ services:
       - "8090:80"
     # Uppgift 3: webb ska ligga i framsida (med adressen 10.10.1.10) och i baksida
 
+networks:
+framsida:
+ipv4_address: 10.10.1.10 
   api:
     image: traefik/whoami
     # Uppgift 4: api ska bara ligga i baksida, med adressen 10.10.2.20
