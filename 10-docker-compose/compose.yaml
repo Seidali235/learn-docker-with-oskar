@@ -2,6 +2,8 @@ services:
   # nginx: visar webbsidan och ska skicka /api/ vidare till tjänsten api
   web:
   api:
+    helathcheck: 
+      test: ["CMD", "curl", "-f", "http://localhost"]
 image: traefik/whoami 
 
   
