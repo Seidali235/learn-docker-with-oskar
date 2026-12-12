@@ -4,5 +4,5 @@ Skriv ditt svar efter kolonet, på samma rad. Skriv bara svaret, t.ex.   Fråga 
 
 Fråga 1: framsida
 Fråga 2:  baksida 
-Fråga 3:
-Fråga 4:
+Fråga 3: It connects to both networks. 
+Fråga 4: It is isolated within the internal network.
