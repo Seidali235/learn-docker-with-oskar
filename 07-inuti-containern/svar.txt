@@ -4,5 +4,5 @@ Skriv ditt svar efter kolonet, på samma rad. Kommandon skrivs på EN rad.
 
 Fråga 1: it opens shell inside the container 
 Fråga 2:  docker logs -f webb 
-Fråga 3:
-Fråga 4:
+Fråga 3: docker exec webb sh -c 'echo "hello" > /usr/share/nginx/html/index.html' 
+Fråga 4: docker cp webb:/etc/nginx/conf.d/default.conf 
