@@ -10,11 +10,11 @@ image: traefik/whoami
     ports:
       - "9000:80"      # Uppgift 2: ändra till port 9000 på datorn
     volumes:
-    depends_on: 
-    _api  configs:
-    /nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+      depends_on: 
+      _api  configs:
+      /nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
       - ./html:/usr/share/nginx/html:ro
-      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+        - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
     # Uppgift 3: web ska starta efter api (depends_on)
     # Uppgift 5: healthcheck
 
