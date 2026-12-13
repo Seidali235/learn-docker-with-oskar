@@ -7,8 +7,10 @@ services:
 image: traefik/whoami 
 
   
-    image: nginx:alpine
-    ports:
+    image: nginx:alpine 
+           depends_on:
+           -api 
+            ports:
       - "9000:80"      # Uppgift 2: ändra till port 9000 på datorn
     volumes:
       depends_on: 
