@@ -15,7 +15,8 @@ Fråga 2: Containers lack automatic name resolution without a custom network,
 preventing them from finding each other by name. 
 
 Chattövning 13, steg 3: Vilken statuskod svarar servern med när du når den direkt med curl.exe? (tre siffror)
-Fråga 3:
+Fråga 3: The server responds with an HTTP status code of two hundred. 
 
 Sabotage 3 i del 5: Vilken statuskod får webbläsaren när proxy_pass pekar på fel port? (tre siffror)
-Fråga 4:
+Fråga 4: The status code is five hundred two, indicating
+ a bad gateway between the proxy and the server.
