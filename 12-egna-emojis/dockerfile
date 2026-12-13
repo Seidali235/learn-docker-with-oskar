@@ -1,0 +1,2 @@
+ FROM nginx:alpine
+  COPY emojis /usr/share/nginx/html/emojis
