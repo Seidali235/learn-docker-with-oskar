@@ -1,3 +1,4 @@
-FROM nginx:alpine
+FROM nginx:alpineCOPY 
+COPY script.js /usr/share/nginx/html/
 COPY index.html /usr/share/nginx/html/
 COPY emojis /usr/share/nginx/html/emojis
