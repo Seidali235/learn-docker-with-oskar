@@ -7,7 +7,7 @@ services:
 image: traefik/whoami 
 
   
-    image: nginx:alpine 
+           image: nginx:alpine 
            depends_on:
            -api 
             ports:
