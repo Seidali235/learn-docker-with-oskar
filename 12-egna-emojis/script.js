@@ -13,6 +13,7 @@ const span = document.createElement('span');
 span.innerHTML = text.replace(regex, <img src="${path}" alt="${key}" style="height: 20px; vertical-align: middle;">);
 node.parentNode.replaceChild(span, node);
 return;
+span.style.animation = 'slide-up 0.5s ease-out';
 
 
  else {
