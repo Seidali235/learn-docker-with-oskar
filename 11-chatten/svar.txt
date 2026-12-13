@@ -7,7 +7,8 @@ De andra "Svara på"-frågorna i chatt/README.md svarar du på muntligt, till ex
 Skriv ditt svar efter kolonet, på samma rad. Spara filen. Kursappen kontrollerar direkt.
 
 Chattövning 4: Vem översätter namnet chattserver till en IP-adress?
-Fråga 1:
+Fråga 1: Without the network, containers cannot find or communicate
+ with each other, which causes the application to fail. 
 
 Chattövning 12: Varför kan containern som startades utan --network chatt-nat inte hitta klient1?
 Fråga 2:
