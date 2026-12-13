@@ -11,7 +11,8 @@ Fråga 1: Without the network, containers cannot find or communicate
  with each other, which causes the application to fail. 
 
 Chattövning 12: Varför kan containern som startades utan --network chatt-nat inte hitta klient1?
-Fråga 2:
+Fråga 2: Containers lack automatic name resolution without a custom network, 
+preventing them from finding each other by name. 
 
 Chattövning 13, steg 3: Vilken statuskod svarar servern med när du når den direkt med curl.exe? (tre siffror)
 Fråga 3:
