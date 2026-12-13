@@ -30,3 +30,4 @@ const observer = new MutationObserver(() => loadAndReplaceEmojis());
 observer.observe(document.body, { childList: true, subtree: true });
 
 loadAndReplaceEmojis();
+:console.log(`script running`) 
