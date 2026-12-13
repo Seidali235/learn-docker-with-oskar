@@ -29,4 +29,4 @@ console.error('Error loading emojis:', error);
 const observer = new MutationObserver(() => loadAndReplaceEmojis());
 observer.observe(document.body, { childList: true, subtree: true });
 
-loadAndReplaceEmojis(); 
+loadAndReplaceEmojis();
