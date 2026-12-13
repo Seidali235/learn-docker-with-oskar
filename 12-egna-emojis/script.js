@@ -6,6 +6,10 @@ const emojis = await response.json();
 const replaceText = (node) => 
 if (node.nodeType === Node.TEXT_NODE) 
 let text = node.nodeValue;
+if (text.includes('skriver'
+`—
+span.style.animation = 'slide-up 0.5s ease-out';
+}
 for (const [key, path] of Object.entries(emojis)) 
 const regex = new RegExp(:${key}:, 'g');
 if (regex.test(text)) 
