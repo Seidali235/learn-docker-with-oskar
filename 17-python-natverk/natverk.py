@@ -16,7 +16,7 @@ def binart(tal):
     binart(192) -> "11000000"
     binart(5)   -> "00000101"
     """
-    raise NotImplementedError
+    return format(tal, '08b')
 
 
 def natmask(prefix):
