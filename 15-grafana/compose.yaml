@@ -16,7 +16,7 @@ volumes:
 source: ./grafana/provisioning
 target: /etc/grafana/provisioning
 read_only: true
-- type: bind
+-type: bind
 source: ./grafana/dashboards
 target: /var/lib/grafana/dashboards
 read_only: true
