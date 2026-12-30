@@ -9,3 +9,5 @@ scrape_configs:
       - targets: ["localhost:9090"]
 
   # Uppgift 3: lägg till jobbet nginx som hämtar från exporter:9113
+job_name: nginx
+ targets: ['localhost:9113']
