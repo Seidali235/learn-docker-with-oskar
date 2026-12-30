@@ -12,7 +12,13 @@ ports:
 environment:
 GF_SECURITY_ADMIN_PASSWORD: byt-mig
 volumes:
-- ./grafana/provisioning:/etc/grafana/provisioning:ro
-- ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+( type: bind
+source: ./grafana/provisioning
+target: /etc/grafana/provisioning
+read_only: true
+( type: bind
+source: ./grafana/dashboards
+target: /var/lib/grafana/dashboards
+read_only: true
 depends_on:
 - prometheus
