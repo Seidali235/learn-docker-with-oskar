@@ -19,7 +19,8 @@ def las_tjanster(fil):
 
     tjanster.json:  [{"namn": "webb", "url": "http://localhost:8080/"}, ...]
     """
-    raise NotImplementedError
+    with open('tjanster.json', 'r') as f:
+return json.load(f)
 
 
 def kontrollera(url, timeout=3):
