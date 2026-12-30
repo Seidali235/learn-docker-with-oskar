@@ -22,3 +22,6 @@ target:    /var/lib/grafana/dashboards
 read_only: true
 depends_on:
 - prometheus
+networks:
+chatt-nat:
+external: true
